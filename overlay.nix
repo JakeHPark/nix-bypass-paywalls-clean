@@ -9,7 +9,7 @@ in
       guid = "magnolia@12.34";
       slug = "bypass-paywalls-clean";
       version = "4.5.1.0";
-      url = "https://gitflic.ru/project/magnolia1234/bpc_uploads/blob/raw?file=bypass_paywalls_clean-4.5.1.0.xpi&commit=5a642065d46aa8bfcfee319edb404b39f5e89ce4";
+      url = "https://gitflic.ru/project/magnolia1234/bpc_uploads/blob/raw?file=bypass_paywalls_clean-4.5.1.0.xpi&commit=8dbfdf3d235df365c30477ec5bcb0b5d82bf18d5";
       hash = "sha256-mQ4ahXYljcdDzlwzE/Jem/OtwilS3yfCXUbej9EOBQM=";
       permissions = [
         "<all_urls>"
