@@ -8,9 +8,9 @@ in
     bypass-paywalls-clean = buildFirefoxXpiAddon {
       guid = "magnolia@12.34";
       slug = "bypass-paywalls-clean";
-      version = "4.5.1.4";
-      url = "https://gitflic.ru/project/magnolia1234/bpc_uploads/blob/raw?file=bypass_paywalls_clean-4.5.1.4.xpi&commit=0c227812aae17b7a0dfd04008bb3fcf0d01da41a";
-      hash = "sha256-X9i1El98Ikr4XKj/r19+ecqYLNqnSurh0ktNMS/0WmU=";
+      version = "4.5.1.5";
+      url = "https://gitflic.ru/project/magnolia1234/bpc_uploads/blob/raw?file=bypass_paywalls_clean-4.5.1.5.xpi&commit=072eca58ccb7e53b2f918d474346c9afe6ed74f7";
+      hash = "sha256-PVo9ZXFxHUBsS4YCL6adLaDeUwnBF4R2kHChcZG65aU=";
       permissions = [
         "<all_urls>"
         "cookies"
